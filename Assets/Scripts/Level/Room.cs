@@ -121,7 +121,7 @@ public class Room : MonoBehaviour
         bool recent = Time.unscaledTime - bannerTime < 2.5f;
         if (IsCleared && (IsFinalRoom || recent))
         {
-            string text = IsFinalRoom ? "ALL ROOMS CLEARED!" : " NEXT ROOM IS OPEN";
+            string text = IsFinalRoom ? "ALL ROOMS CLEARED!" : "FLOOR CLEARED! NEXT ROOM IS OPEN";
             bannerStyle.normal.textColor = IsFinalRoom ? new Color(1f, 0.85f, 0.2f) : new Color(0.3f, 1f, 0.5f);
             GUI.Label(new Rect(0, Screen.height * 0.18f, Screen.width, 60), text, bannerStyle);
         }

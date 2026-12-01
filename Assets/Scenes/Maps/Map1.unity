@@ -1803,7 +1803,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 58.1, y: -142.7}
+  m_AnchoredPosition: {x: 141, y: -58}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1307079839
@@ -1853,8 +1853,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20
-  m_fontSizeBase: 20
+  m_fontSize: 28
+  m_fontSizeBase: 28
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1892,7 +1892,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 155.11682, y: 0, z: -114.2558, w: 26.6792}
+  m_margin: {x: -0.34765625, y: 0, z: -2.20932, w: -1.3323975}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1940,7 +1940,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 291.3, y: -96.8}
+  m_AnchoredPosition: {x: -1000, y: -38}
   m_SizeDelta: {x: 382.4026, y: 47.55713}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1331647907
@@ -2029,7 +2029,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -114.2558, w: 6.4465637}
+  m_margin: {x: 0, y: 0, z: -0.80877686, w: 0.84436035}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -3315,7 +3315,7 @@ MonoBehaviour:
   roomNumber: 1
   totalRooms: 5
   enemiesRoot: {fileID: 0}
-  clearSound: {fileID: 0}
+  clearSound: {fileID: 8300000, guid: 34b7131986f2a4d9987c5c1f468bde47, type: 3}
 --- !u!4 &2143490848
 Transform:
   m_ObjectHideFlags: 0

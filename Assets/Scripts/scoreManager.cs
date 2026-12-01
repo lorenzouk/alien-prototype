@@ -5,7 +5,7 @@ using TMPro;
 
 public class ScoreManager : MonoBehaviour
 {
-    public static int startingLives = 9;
+    public static int startingLives = 6;
     public static ScoreManager Instance;
     public TextMeshProUGUI scoreText;
     public TextMeshProUGUI livesText;
